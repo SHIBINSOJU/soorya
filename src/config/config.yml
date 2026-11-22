@@ -246,7 +246,7 @@ tickets:
   # MENTION POLICY: the welcome message mentions ONLY the ticket creator
   # plus this global support role. "" = no global role ping (per-category
   # staffRoleIds below are still mentioned). Never hardcode roles in code.
-  support_role_id: "1547085020957773884"       # Global support role ID, e.g. "1556360796085293146"
+  support_role_id: "1561113471754567700"       # Global support role ID, e.g. "1556360796085293146"
 
   naming:
     format: "ticket-{number}"   # Tokens: {number} {username} {category} — sequential IDs never reuse numbers
@@ -268,7 +268,7 @@ tickets:
       emoji: "🎫"
       categoryId: "1561104059963019304"
       staffRoleIds:
-        - "1547085020957773884"
+        - "1561113471754567700"
 
     report:
       name: "Technical Support / Report"
@@ -276,7 +276,7 @@ tickets:
       emoji: "🛠️"
       categoryId: "1561104059963019304"
       staffRoleIds:
-        - "1547085020957773884"
+        - "1561113471754567700"
 
     purchase:
       name: "Purchase / Donation Support"
@@ -284,7 +284,7 @@ tickets:
       emoji: "💰"
       categoryId: "1561104059963019304"
       staffRoleIds:
-        - "1547085020957773884"
+        - "1561113471754567700"
 
 autorole:
   enabled: false         # Disabled by default; enable per server via /autorole enable
