@@ -1,6 +1,6 @@
-# Setup Guide — YT HIVE Discord Bot
+# Setup Guide — RISE STUDIO Discord Bot
 
-Get your YT HIVE Bot online in a few simple steps.
+Get your RISE STUDIO Bot online in a few simple steps.
 
 ---
 
@@ -10,7 +10,7 @@ Get your YT HIVE Bot online in a few simple steps.
 |---|---|
 | **Node.js** | v18+ (`node -v` to check) |
 | **npm** | Bundled with Node.js |
-| **MongoDB** | Local MongoDB (`mongodb://localhost:27017/yt_hive_bot`) or free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster |
+| **MongoDB** | Local MongoDB (`mongodb://localhost:27017/rise_studio_bot`) or free [MongoDB Atlas](https://www.mongodb.com/atlas) cluster |
 | **Discord Account** | Developer permissions to create applications and invite bots |
 
 ---
@@ -18,7 +18,7 @@ Get your YT HIVE Bot online in a few simple steps.
 ## 2. Create Your Discord Application & Bot
 
 1. Open the [Discord Developer Portal](https://discord.com/developers/applications).
-2. Click **New Application** → Name it **YT HIVE** (or your preferred name) → Click **Create**.
+2. Click **New Application** → Name it **RISE STUDIO** (or your preferred name) → Click **Create**.
 3. Go to **Bot** in the left sidebar:
    - Click **Reset Token** (or Copy Token). This is your `DISCORD_TOKEN`.
    - Scroll down to **Privileged Gateway Intents** and enable both:
@@ -51,7 +51,7 @@ Open `.env` in the bot's root folder and fill in your details:
 DISCORD_TOKEN=your_bot_token_here
 CLIENT_ID=your_client_id_here
 GUILD_ID=your_server_guild_id_here
-MONGODB_URI=mongodb://localhost:27017/yt_hive_bot
+MONGODB_URI=mongodb://localhost:27017/rise_studio_bot
 ```
 
 ### How to get your Server (Guild) ID:
@@ -71,7 +71,7 @@ tickets:
   enabled: true
   panel:
     channelId: "YOUR_SUPPORT_CHANNEL_ID"      # Channel where /ticket panel is posted
-    title: "🎫 YT HIVE Support Center"
+    title: "🎫 RISE STUDIO Support Center"
     description: "Need help? Select a category below.\nOur support team will assist you shortly."
   logs:
     enabled: true
@@ -132,14 +132,14 @@ welcome:
   invitedBy: "📨 Invited by {inviter}"    # small line under the card ("" = hidden)
   footer:
     enabled: true                         # small line under the card, inside the container
-    text: "Enjoy your stay in YT HIVE."    # never drawn into the image
+    text: "Enjoy your stay in RISE STUDIO."    # never drawn into the image
   card:
     background:
-      path: "./assets/welcome-yt-hive-purple.png"   # local artwork (wins over url)
+      path: "./assets/welcome-rise-studio-purple.png"   # local artwork (wins over url)
       url: ""
     heading: "WELCOME TO"
     title: "{server}"
-    subtitle: "You are member #{membercount} of the hive"
+    subtitle: "You are member #{membercount} of RISE STUDIO"
     mention: "{mention}"                  # the ping above the card ("" = no ping)
     icon: true                            # server icon next to the greeting/mention
     scrim: true                           # rounded plate behind the text
@@ -175,7 +175,7 @@ npm run dev
 ...
 📊 Total Commands Loaded: 47
 📊 Total Events Loaded: 33
-[INFO] Logged in as YT HIVE#0000!
+[INFO] Logged in as RISE STUDIO#0000!
 ✅ Successfully registered 47 slash commands.
 ```
 

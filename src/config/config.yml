@@ -15,11 +15,11 @@ welcome:
   # ── Render mode ────────────────────────────────────────────────────────────
   # "classic" = title + copy blocks + banner image (everything configured below).
   # "card"    = ONE generated image: member avatar on the left, "WELCOME TO /
-  #             {server}" / "You are member #N of the hive" on the right, plus
+  #             {server}" / "You are member #N of RISE STUDIO" on the right, plus
   #             a tiny mention line. See the `card:` section further down.
   # A single server can switch modes at runtime: /welcome → 🧩 Layout (saved per
   # server in GuildSettings.welcome.layout, so one bot can serve both styles).
-  # YT HIVE uses the generated "card" image (see the `card:` section below).
+  # RISE STUDIO uses the generated "card" image (see the `card:` section below).
   layout: "card"
 
   # ── Welcome message layout ─────────────────────────────────────────────────
@@ -27,13 +27,13 @@ welcome:
   #   title (with thumbnail) → description → greeting → steps → outro → image → footer
   # Placeholders: {user} {mention} {username} {displayname} {displaynameStyled}
   #               {server} {membercount} {joined} {created}
-  title: "YT HIVE"         # "" = no title line
+  title: "RISE STUDIO"         # "" = no title line
 
   # 📝 Main copy (/welcome "Edit Message"). Blank lines start a new paragraph.
   description: |-
     Hey {mention} 👋
 
-    Welcome to YT HIVE!
+    Welcome to RISE STUDIO!
 
     We're glad to have you here. Take a moment to explore the server, check the rules, and get familiar with the community.
 
@@ -60,7 +60,7 @@ welcome:
   # 🖼️ Header thumbnail: the small square picture next to the title.
   # url = remote link · path = local file uploaded with the message (Discord CDN
   # links expire, a local file never does). Falls back to the member's avatar.
-  # Off for YT HIVE: the card layout shows the real server icon instead of a
+  # Off for RISE STUDIO: the card layout shows the real server icon instead of a
   # static logo.
   thumbnail:
     enabled: false
@@ -73,7 +73,7 @@ welcome:
   image:
     enabled: true
     url: ""
-    path: "./assets/welcome-yt-hive-purple.png"   # local file wins over url
+    path: "./assets/welcome-rise-studio-purple.png"   # local file wins over url
 
   # Legacy animated welcome GIF — only used when no banner image url is set.
   # source: "url"  -> uses the http(s) url below
@@ -88,7 +88,7 @@ welcome:
   # image, never baked into the artwork). Also used by the classic layout.
   footer:
     enabled: true
-    text: "Enjoy your stay in YT HIVE."
+    text: "Enjoy your stay in RISE STUDIO."
 
   # Credit line under the card: who invited the new member. Read from the
   # invite-tracking data; {inviter} becomes a mention, or "someone" when the
@@ -101,11 +101,11 @@ welcome:
   # animated GIF background stays animated. Nothing is written to disk.
   card:
     background:
-      path: "./assets/welcome-yt-hive-purple.png"   # YT HIVE violet artwork (no text baked in)
+      path: "./assets/welcome-rise-studio-purple.png"   # RISE STUDIO violet artwork (no text baked in)
       url: ""              # used only when no local path is set
     heading: "WELCOME TO"                       # small line
     title: "{server}"                           # big line
-    subtitle: "You are member #{membercount} of the hive"
+    subtitle: "You are member #{membercount} of RISE STUDIO"
     mention: "{mention}"   # tiny line sent above the card — this is the ping; "" = no ping
     icon: true             # show the server icon next to the mention line
     # The text sits on a rounded "plate" so the card reads as one designed block.
@@ -231,7 +231,7 @@ tickets:
 
   panel:
     channelId: "1570473665638961342"           # Default channel for /ticket panel ("" = current channel)
-    title: "🎫 YT HIVE Support Center"
+    title: "🎫 RISE STUDIO Support Center"
     description: "Need help? Select a category below.\nOur support team will assist you shortly."
 
   logs:
@@ -331,7 +331,7 @@ invites:
   minAccountAgeDays: 3      # Legacy base threshold; used when altDetection.minAccountAgeDays is unset
   trackLeaves: true         # Whether to count leaves against the inviter (a rejoin gives the point back)
   joinMessage: "📥 **{member}** joined using invite code `{code}` from **{inviter}** (now has **{inviterTotal}** invites)!"
-  rejoinMessage: "🔁 **{member}** rejoined the hive — originally invited by **{inviter}** (now has **{inviterTotal}** invites)."
+  rejoinMessage: "🔁 **{member}** rejoined RISE STUDIO — originally invited by **{inviter}** (now has **{inviterTotal}** invites)."
   altJoinMessage: "⚠️ **{member}** joined, but was flagged as a possible alt ({altReason}). Invited by **{inviter}**."
   leaveMessage: "📤 **{member}** left. They were invited by **{inviter}** (now has **{inviterTotal}** invites)."
   vanityJoinMessage: "🔗 **{member}** joined using the server vanity URL!"

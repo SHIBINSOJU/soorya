@@ -303,7 +303,7 @@ async function composeAvatarCard(member, config = {}) {
 
     const accentColor = parseHexColor(config.accentColor, 0x57f287ff);
     // Plate behind the text: `scrimColor` is the tint (dark violet by default
-    // for the YT HIVE artwork) and `scrimOpacity` how solid it looks.
+    // for the RISE STUDIO artwork) and `scrimOpacity` how solid it looks.
     const scrimOpacity = Math.min(1, Math.max(0, Number(config?.card?.scrimOpacity ?? 0.62)));
     const scrimTint = parseHexColor(config?.card?.scrimColor, 0x000000);
     const scrimColor = config?.card?.scrim === false

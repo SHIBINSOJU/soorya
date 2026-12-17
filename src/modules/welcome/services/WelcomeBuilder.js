@@ -107,7 +107,7 @@ function resolveServerIconURL(member, config, files) {
  *   [card image]
  *   ──────────
  *   -# invitedBy ("📨 Invited by @x")
- *   -# footer ("Enjoy your stay in YT HIVE.")
+ *   -# footer ("Enjoy your stay in RISE STUDIO.")
  * Every line above/below the image is Discord text — the artwork never carries
  * copy. `extra` carries resolved tokens such as {inviter}.
  */

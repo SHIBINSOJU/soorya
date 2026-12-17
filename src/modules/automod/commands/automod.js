@@ -389,7 +389,7 @@ async function showStatus(interaction) {
     });
     await interaction.editReply({
         ...buildInfoContainer({
-            header: '🛡️ YT HIVE AUTOMOD',
+            header: '🛡️ RISE STUDIO AUTOMOD',
             fields: [
                 { label: 'System', value: config.enabled ? '🟢 Enabled' : '🔴 Disabled' },
                 { label: 'Rules', value: ruleLines.join('\n') },
