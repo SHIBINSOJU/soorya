@@ -95,7 +95,7 @@ function buildTicketOpen(ticket, category) {
         : '';
 
     const lines = [
-        `Welcome <@${ticket.userId}>!`,
+        `WELCOME TO RISE STUDIO SUPPORT.\n<@${ticket.userId}>`,
         '',
         closed ? 'This ticket is currently **closed**.' : 'Your ticket has been created.',
         '',

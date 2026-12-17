@@ -231,7 +231,7 @@ tickets:
 
   panel:
     channelId: "1570473665638961342"           # Default channel for /ticket panel ("" = current channel)
-    title: "🎫 RISE STUDIO Support Center"
+    title: "🎫 RISE STUDIO SUPPORT"
     description: "Need help? Select a category below.\nOur support team will assist you shortly."
 
   logs:

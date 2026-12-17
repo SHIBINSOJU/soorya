@@ -71,7 +71,7 @@ tickets:
   enabled: true
   panel:
     channelId: "YOUR_SUPPORT_CHANNEL_ID"      # Channel where /ticket panel is posted
-    title: "🎫 RISE STUDIO Support Center"
+    title: "🎫 RISE STUDIO SUPPORT"
     description: "Need help? Select a category below.\nOur support team will assist you shortly."
   logs:
     enabled: true
